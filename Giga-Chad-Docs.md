@@ -31,6 +31,6 @@ Other commands, mostly utility:
 
 ## [Privacy Policy](https://docs.gigachad-bot.xyz/privacy)
 
-##  [Invite the bot!](https://discord.com/api/oauth2/authorize?client_id=843550872293867570&permissions=67584&scope=bot%20applications.commands)
+##  [Invite the bot!](https://dsc.gg/gigachad)
 
 If you have suggestions/features that could be nice to add, join the support server to suggest them!
